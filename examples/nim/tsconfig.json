@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "noEmit": true },
+  "include": ["simulation.config.ts", "play.ts", "src/**/*.ts"]
+}

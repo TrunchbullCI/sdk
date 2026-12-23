@@ -1,0 +1,22 @@
+{
+  "name": "nim-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/driver.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/driver.js",
+    "play": "pnpm run build && node --experimental-strip-types play.ts",
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trunchbull/simulation": "workspace:^",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "esbuild": "^0.28.1",
+    "typescript": "^5.9.3"
+  }
+}
