@@ -15,7 +15,7 @@ participants' seats and runs it.
   [Standard Schema](https://standardschema.dev) validator. Handler types are
   inferred from it, and an invalid action is rejected before it reaches your code.
 - **One or many participants.** A simulation has 1 to 16 roles, each one a model
-  under test, a fixed model, a choice from an allowed list, or a script.
+  under test, a fixed model, or a choice from an allowed list.
 - **Testable without a model.** The driver protocol runs in-process, so an
   environment can be unit tested without an API key.
 
@@ -139,6 +139,9 @@ pnpm install
 pnpm --filter nim-simulation play
 ```
 
+The [`@trunchbull/simulation` README](./packages/simulation-sdk/README.md) is the
+full guide: project setup, testing, graders, artifacts and failure handling.
+
 To put real models in the seats, use the [`trunchbull`](https://www.npmjs.com/package/trunchbull)
 CLI from a simulation project. `sim check` validates the definition, and
 `sim run` plays it locally with your own OpenRouter key.
@@ -168,7 +171,8 @@ pnpm test
 
 Inside the workspace, packages import each other's TypeScript source, so a
 change in `simulation-contracts` shows up in `simulation-sdk` without a build.
-npm releases are published from Trunchbull's main repository.
+npm releases are published from Trunchbull's main repository, which is private, so
+the `repository` field in each `package.json` points there.
 
 ## Documentation
 

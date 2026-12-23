@@ -1,11 +1,12 @@
 {
   "name": "@trunchbull/simulation-contracts",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Runtime contracts shared by Trunchbull simulation components.",
   "license": "MIT",
   "type": "module",
   "files": [
     "dist",
+    "README.md",
     "LICENSE"
   ],
   "publishConfig": {
@@ -23,6 +24,10 @@
       }
     },
     "types": "./dist/index.d.ts"
+  },
+  "homepage": "https://github.com/TrunchbullCI/sdk/tree/main/packages/simulation-contracts#readme",
+  "bugs": {
+    "url": "https://github.com/TrunchbullCI/sdk/issues"
   },
   "repository": {
     "type": "git",
